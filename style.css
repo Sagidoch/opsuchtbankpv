@@ -1,0 +1,39 @@
+:root{--main:#00ffaa;}
+body{
+    margin:0;
+    font-family:system-ui;
+    background:radial-gradient(circle at top,#0a0f1c,#020617);
+    color:white;
+    transition:0.5s;
+}
+#app{max-width:600px;margin:auto;padding:20px;}
+#loginOverlay{
+    position:fixed; inset:0;
+    display:flex; justify-content:center; align-items:center;
+    background:rgba(0,0,0,0.85); z-index:1000;
+}
+.login-box{
+    background:rgba(255,255,255,0.05); padding:30px; border-radius:20px;
+    backdrop-filter:blur(10px); text-align:center;
+}
+.login-box input{
+    width:100%; margin:8px 0; padding:12px; border-radius:10px; border:none;
+    background:rgba(255,255,255,0.05); color:white;
+}
+.header{display:flex; justify-content:space-between; align-items:center;}
+.credit-card{
+    margin-top:20px; height:180px; border-radius:20px; padding:20px;
+    background:var(--main); box-shadow:0 20px 60px rgba(0,0,0,0.8);
+    position:relative; color:white; font-weight:bold; transition:0.5s;
+}
+.number{margin-top:40px;letter-spacing:3px;}
+.name{position:absolute;bottom:20px;}
+.exp{position:absolute;bottom:20px;right:20px;}
+.balance-box{text-align:center;margin:25px 0;}
+.balance-box h2{font-size:2.5em;}
+input{width:100%; margin:5px 0; padding:12px; border-radius:10px; border:none; background:rgba(255,255,255,0.05); color:white;}
+.btn{width:100%; padding:12px; border:none; border-radius:12px; background:var(--main); color:white; font-weight:bold; cursor:pointer; transition:0.3s; margin-top:5px;}
+.btn:hover{transform:scale(1.05); box-shadow:0 0 20px #00ffaa;}
+.card-box{background:rgba(255,255,255,0.05); padding:15px; border-radius:15px; margin-top:15px;}
+table{width:100%; border-collapse:collapse; margin-top:10px;}
+table th, table td{border:1px solid rgba(255,255,255,0.2); padding:8px; text-align:center;}
